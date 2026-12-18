@@ -103,3 +103,13 @@ Personal project for my own hardware, with only my own code. The plotter protoco
 Copyright © 2026 Oliver Köster
 
 Knutcut is free software under the [GNU General Public License v3.0](LICENSE). You may use, study, modify, and share it. If you distribute it or a modified version, it has to stay open source under the same GPL-3.0 licence and keep this copyright notice, so credit stays with the author.
+
+## Support
+
+If you like what I do, you can buy me a coffee*:
+
+<p align="center">
+  <a href="https://ko-fi.com/knutwurst"><img src="https://img.shields.io/badge/%E2%98%95%20Buy%20me%20a%20coffee-on%20Ko--fi-00BFA5?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support me on Ko-fi" height="56"></a>
+</p>
+
+<sub>*It doesn't have to be a big donation. A few cents show me who uses the tool and cares about where it goes next. That keeps me motivated, and I know I'm not coding for the bin ;)</sub>
